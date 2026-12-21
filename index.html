@@ -1,9 +1,0 @@
-<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111827"><link rel="manifest" href="manifest.webmanifest"><title>Schach-Labor</title><link rel="stylesheet" href="style.css"></head>
-<body><main><header><div class="brand">♟ Schach-Labor</div><span class="tag">Offline-Analyse</span></header>
-<section class="card"><h1>Stellung analysieren</h1><p>Füge eine FEN-Stellung aus einer abgeschlossenen Partie ein. Die Analyse läuft lokal auf deinem Gerät.</p>
-<label for="fen">FEN</label><textarea id="fen" rows="3" spellcheck="false">rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1</textarea>
-<div class="row"><label for="depth">Analysetiefe</label><select id="depth"><option value="10">10 – schnell</option><option value="14" selected>14 – normal</option><option value="18">18 – gründlich</option></select></div>
-<button id="go">Stellung analysieren</button><p id="status" role="status">Engine wird geladen …</p></section>
-<section class="card result"><h2>Ergebnis</h2><div id="eval">Noch keine Analyse</div><div id="move"></div><pre id="lines"></pre></section>
-<footer>Für Training und die Nachanalyse beendeter Partien. Keine Verbindung zu Chess.com.</footer></main><script src="app.js"></script></body></html>
